@@ -1,19 +1,29 @@
 Welcome to the arc-200 wiki!
 
-ARC200 App
+# ARC200 App
 
-Home - Displays user balance for tokens
+## Locations
 
-Location: /
+### Home
 
-Mint - Allows user to mint token
+Displays user balance for tokens
 
-Location: /#/mint
+Location: `/`
 
-Transaction - Show send/receive transactions for user with token
+### Mint
 
-Location: /#/transaction/1
+Allows user to mint token
 
-Token - Show token metadata, holders, and transactions for token
+Location: `/#/mint`
 
-Location: /#/token/1
+### Transaction
+
+Show send/receive transactions for user with token
+
+Location: `/#/transaction/1`
+
+### Token 
+
+Show token metadata, holders, and transactions for token
+
+Location: `/#/token/1`
